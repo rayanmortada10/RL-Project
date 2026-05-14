@@ -1,0 +1,14 @@
+{
+  "k=1": {
+    "mean_success_rate": 0.6,
+    "std_success_rate": 0.0,
+    "mean_first_success": 2.0,
+    "num_seeds": 1
+  },
+  "k=4": {
+    "mean_success_rate": 0.6,
+    "std_success_rate": 0.0,
+    "mean_first_success": 6.0,
+    "num_seeds": 1
+  }
+}

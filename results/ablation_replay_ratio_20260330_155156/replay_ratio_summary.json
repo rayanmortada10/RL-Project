@@ -1,0 +1,16 @@
+{
+  "k=0": {
+    "k_value": 0,
+    "expected_her_ratio": 0,
+    "mean_success_rate": 0.44,
+    "std_success_rate": 0.03999999999999998,
+    "num_seeds": 2
+  },
+  "k=4": {
+    "k_value": 4,
+    "expected_her_ratio": 0.8,
+    "mean_success_rate": 0.84,
+    "std_success_rate": 0.010000000000000009,
+    "num_seeds": 2
+  }
+}
